@@ -1,0 +1,484 @@
+{
+  "graph": {
+    "nodes": {
+      "notification-service": {
+        "name": "notification-service",
+        "type": "app",
+        "data": {
+          "root": "apps/notification-service",
+          "name": "notification-service",
+          "$schema": "../../node_modules/nx/schemas/project-schema.json",
+          "sourceRoot": "apps/notification-service/src",
+          "projectType": "application",
+          "targets": {
+            "build": {
+              "dependsOn": [
+                "^build"
+              ],
+              "inputs": [
+                "production",
+                "^production"
+              ],
+              "executor": "@nx/js:tsc",
+              "outputs": [
+                "{options.outputPath}"
+              ],
+              "options": {
+                "outputPath": "dist/apps/notification-service",
+                "main": "apps/notification-service/src/main.ts",
+                "tsConfig": "apps/notification-service/tsconfig.app.json",
+                "assets": [
+                  "apps/notification-service/src/assets"
+                ]
+              },
+              "configurations": {}
+            },
+            "serve": {
+              "executor": "nx:run-commands",
+              "options": {
+                "command": "ts-node apps/notification-service/src/main.ts"
+              },
+              "configurations": {}
+            },
+            "lint": {
+              "inputs": [
+                "default",
+                "{workspaceRoot}/.eslintrc.json"
+              ],
+              "executor": "@nx/eslint:lint",
+              "options": {},
+              "configurations": {}
+            }
+          },
+          "tags": [],
+          "implicitDependencies": []
+        }
+      },
+      "inventory-service": {
+        "name": "inventory-service",
+        "type": "app",
+        "data": {
+          "root": "apps/inventory-service",
+          "name": "inventory-service",
+          "$schema": "../../node_modules/nx/schemas/project-schema.json",
+          "sourceRoot": "apps/inventory-service/src",
+          "projectType": "application",
+          "targets": {
+            "build": {
+              "dependsOn": [
+                "^build"
+              ],
+              "inputs": [
+                "production",
+                "^production"
+              ],
+              "executor": "@nx/js:tsc",
+              "outputs": [
+                "{options.outputPath}"
+              ],
+              "options": {
+                "outputPath": "dist/apps/inventory-service",
+                "main": "apps/inventory-service/src/main.ts",
+                "tsConfig": "apps/inventory-service/tsconfig.app.json",
+                "assets": [
+                  "apps/inventory-service/src/assets"
+                ]
+              },
+              "configurations": {}
+            },
+            "serve": {
+              "executor": "nx:run-commands",
+              "options": {
+                "command": "ts-node apps/inventory-service/src/main.ts"
+              },
+              "configurations": {}
+            },
+            "lint": {
+              "inputs": [
+                "default",
+                "{workspaceRoot}/.eslintrc.json"
+              ],
+              "executor": "@nx/eslint:lint",
+              "options": {},
+              "configurations": {}
+            }
+          },
+          "tags": [],
+          "implicitDependencies": []
+        }
+      },
+      "event-contracts": {
+        "name": "event-contracts",
+        "type": "lib",
+        "data": {
+          "root": "libs/event-contracts",
+          "name": "event-contracts",
+          "$schema": "../../node_modules/nx/schemas/project-schema.json",
+          "sourceRoot": "libs/event-contracts/src",
+          "projectType": "library",
+          "targets": {
+            "build": {
+              "dependsOn": [
+                "^build"
+              ],
+              "inputs": [
+                "production",
+                "^production"
+              ],
+              "executor": "@nx/js:tsc",
+              "outputs": [
+                "{options.outputPath}"
+              ],
+              "options": {
+                "outputPath": "dist/libs/event-contracts",
+                "main": "libs/event-contracts/src/index.ts",
+                "tsConfig": "libs/event-contracts/tsconfig.lib.json",
+                "assets": [
+                  "libs/event-contracts/*.md"
+                ]
+              },
+              "configurations": {}
+            },
+            "lint": {
+              "inputs": [
+                "default",
+                "{workspaceRoot}/.eslintrc.json"
+              ],
+              "executor": "@nx/eslint:lint",
+              "options": {},
+              "configurations": {}
+            }
+          },
+          "tags": [],
+          "implicitDependencies": []
+        }
+      },
+      "payment-service": {
+        "name": "payment-service",
+        "type": "app",
+        "data": {
+          "root": "apps/payment-service",
+          "name": "payment-service",
+          "$schema": "../../node_modules/nx/schemas/project-schema.json",
+          "sourceRoot": "apps/payment-service/src",
+          "projectType": "application",
+          "targets": {
+            "build": {
+              "dependsOn": [
+                "^build"
+              ],
+              "inputs": [
+                "production",
+                "^production"
+              ],
+              "executor": "@nx/js:tsc",
+              "outputs": [
+                "{options.outputPath}"
+              ],
+              "options": {
+                "outputPath": "dist/apps/payment-service",
+                "main": "apps/payment-service/src/main.ts",
+                "tsConfig": "apps/payment-service/tsconfig.app.json",
+                "assets": [
+                  "apps/payment-service/src/assets"
+                ]
+              },
+              "configurations": {}
+            },
+            "serve": {
+              "executor": "nx:run-commands",
+              "options": {
+                "command": "ts-node apps/payment-service/src/main.ts"
+              },
+              "configurations": {}
+            },
+            "lint": {
+              "inputs": [
+                "default",
+                "{workspaceRoot}/.eslintrc.json"
+              ],
+              "executor": "@nx/eslint:lint",
+              "options": {},
+              "configurations": {}
+            }
+          },
+          "tags": [],
+          "implicitDependencies": []
+        }
+      },
+      "order-service": {
+        "name": "order-service",
+        "type": "app",
+        "data": {
+          "root": "apps/order-service",
+          "name": "order-service",
+          "$schema": "../../node_modules/nx/schemas/project-schema.json",
+          "sourceRoot": "apps/order-service/src",
+          "projectType": "application",
+          "targets": {
+            "build": {
+              "dependsOn": [
+                "^build"
+              ],
+              "inputs": [
+                "production",
+                "^production"
+              ],
+              "executor": "@nx/js:tsc",
+              "outputs": [
+                "{options.outputPath}"
+              ],
+              "options": {
+                "outputPath": "dist/apps/order-service",
+                "main": "apps/order-service/src/main.ts",
+                "tsConfig": "apps/order-service/tsconfig.app.json",
+                "assets": [
+                  "apps/order-service/src/assets"
+                ]
+              },
+              "configurations": {}
+            },
+            "serve": {
+              "executor": "nx:run-commands",
+              "options": {
+                "command": "ts-node apps/order-service/src/main.ts"
+              },
+              "configurations": {}
+            },
+            "lint": {
+              "inputs": [
+                "default",
+                "{workspaceRoot}/.eslintrc.json"
+              ],
+              "executor": "@nx/eslint:lint",
+              "options": {},
+              "configurations": {}
+            }
+          },
+          "tags": [],
+          "implicitDependencies": []
+        }
+      },
+      "shared-logger": {
+        "name": "shared-logger",
+        "type": "lib",
+        "data": {
+          "root": "libs/shared-logger",
+          "name": "shared-logger",
+          "$schema": "../../node_modules/nx/schemas/project-schema.json",
+          "sourceRoot": "libs/shared-logger/src",
+          "projectType": "library",
+          "targets": {
+            "build": {
+              "dependsOn": [
+                "^build"
+              ],
+              "inputs": [
+                "production",
+                "^production"
+              ],
+              "executor": "@nx/js:tsc",
+              "outputs": [
+                "{options.outputPath}"
+              ],
+              "options": {
+                "outputPath": "dist/libs/shared-logger",
+                "main": "libs/shared-logger/src/index.ts",
+                "tsConfig": "libs/shared-logger/tsconfig.lib.json",
+                "assets": [
+                  "libs/shared-logger/*.md"
+                ]
+              },
+              "configurations": {}
+            },
+            "lint": {
+              "inputs": [
+                "default",
+                "{workspaceRoot}/.eslintrc.json"
+              ],
+              "executor": "@nx/eslint:lint",
+              "options": {},
+              "configurations": {}
+            }
+          },
+          "tags": [],
+          "implicitDependencies": []
+        }
+      },
+      "auth-service": {
+        "name": "auth-service",
+        "type": "app",
+        "data": {
+          "root": "apps/auth-service",
+          "name": "auth-service",
+          "$schema": "../../node_modules/nx/schemas/project-schema.json",
+          "sourceRoot": "apps/auth-service/src",
+          "projectType": "application",
+          "targets": {
+            "build": {
+              "dependsOn": [
+                "^build"
+              ],
+              "inputs": [
+                "production",
+                "^production"
+              ],
+              "executor": "@nx/js:tsc",
+              "outputs": [
+                "{options.outputPath}"
+              ],
+              "options": {
+                "outputPath": "dist/apps/auth-service",
+                "main": "apps/auth-service/src/main.ts",
+                "tsConfig": "apps/auth-service/tsconfig.app.json",
+                "assets": [
+                  "apps/auth-service/src/assets"
+                ]
+              },
+              "configurations": {}
+            },
+            "serve": {
+              "executor": "nx:run-commands",
+              "options": {
+                "command": "ts-node apps/auth-service/src/main.ts"
+              },
+              "configurations": {}
+            },
+            "lint": {
+              "inputs": [
+                "default",
+                "{workspaceRoot}/.eslintrc.json"
+              ],
+              "executor": "@nx/eslint:lint",
+              "options": {},
+              "configurations": {}
+            }
+          },
+          "tags": [],
+          "implicitDependencies": []
+        }
+      },
+      "api-gateway": {
+        "name": "api-gateway",
+        "type": "app",
+        "data": {
+          "root": "apps/api-gateway",
+          "name": "api-gateway",
+          "$schema": "../../node_modules/nx/schemas/project-schema.json",
+          "sourceRoot": "apps/api-gateway/src",
+          "projectType": "application",
+          "targets": {
+            "build": {
+              "dependsOn": [
+                "^build"
+              ],
+              "inputs": [
+                "production",
+                "^production"
+              ],
+              "executor": "@nx/js:tsc",
+              "outputs": [
+                "{options.outputPath}"
+              ],
+              "options": {
+                "outputPath": "dist/apps/api-gateway",
+                "main": "apps/api-gateway/src/main.ts",
+                "tsConfig": "apps/api-gateway/tsconfig.app.json",
+                "assets": [
+                  "apps/api-gateway/src/assets"
+                ]
+              },
+              "configurations": {}
+            },
+            "serve": {
+              "executor": "nx:run-commands",
+              "options": {
+                "command": "ts-node apps/api-gateway/src/main.ts"
+              },
+              "configurations": {}
+            },
+            "lint": {
+              "inputs": [
+                "default",
+                "{workspaceRoot}/.eslintrc.json"
+              ],
+              "executor": "@nx/eslint:lint",
+              "options": {},
+              "configurations": {}
+            }
+          },
+          "tags": [],
+          "implicitDependencies": []
+        }
+      }
+    },
+    "dependencies": {
+      "notification-service": [
+        {
+          "source": "notification-service",
+          "target": "event-contracts",
+          "type": "static"
+        },
+        {
+          "source": "notification-service",
+          "target": "shared-logger",
+          "type": "static"
+        }
+      ],
+      "inventory-service": [
+        {
+          "source": "inventory-service",
+          "target": "event-contracts",
+          "type": "static"
+        },
+        {
+          "source": "inventory-service",
+          "target": "shared-logger",
+          "type": "static"
+        }
+      ],
+      "event-contracts": [],
+      "payment-service": [
+        {
+          "source": "payment-service",
+          "target": "event-contracts",
+          "type": "static"
+        },
+        {
+          "source": "payment-service",
+          "target": "shared-logger",
+          "type": "static"
+        }
+      ],
+      "order-service": [
+        {
+          "source": "order-service",
+          "target": "event-contracts",
+          "type": "static"
+        },
+        {
+          "source": "order-service",
+          "target": "shared-logger",
+          "type": "static"
+        }
+      ],
+      "shared-logger": [],
+      "auth-service": [
+        {
+          "source": "auth-service",
+          "target": "shared-logger",
+          "type": "static"
+        }
+      ],
+      "api-gateway": [
+        {
+          "source": "api-gateway",
+          "target": "shared-logger",
+          "type": "static"
+        }
+      ]
+    }
+  },
+  "affectedProjects": [],
+  "criticalPath": []
+}

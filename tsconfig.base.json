@@ -1,0 +1,24 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "ES2021",
+    "module": "esnext",
+    "lib": ["ES2021"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@order-lifecycle-platform/event-contracts": ["libs/event-contracts/src/index.ts"],
+      "@order-lifecycle-platform/shared-logger": ["libs/shared-logger/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}
+
