@@ -112,3 +112,26 @@ Usando BullMQ con Redis:
 - Todos los servicios están en la misma red Docker
 - Redis es compartido para todas las colas
 
+
+## 👨‍💻 Autores ✒️
+
+- **Andrés Coello Goyes** - _SOFTWARE ENGINEER_ - [Andres Coello](https://linktr.ee/gandrescoello)
+
+#### 🔗 Links
+
+[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://andres-coello-goyes.vercel.app/)
+[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrescoellogoyes/)
+[![twitter](https://img.shields.io/badge/twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/acoellogoyes)
+
+## 🙏 Expresiones de Gratitud 🎁
+
+- Pásate por mi perfil para ver algún otro proyecto 📢
+- Desarrollemos alguna app juntos, puedes escribirme en mis redes
+- Muchas gracias por pasarte por este proyecto 🤓
+
+---
+
+⌨️ con ❤️ por [Andres Coello Goyes](https://linktr.ee/gandrescoello) 😊
+
+<img width="400" height="400" alt="1764558900283" src="https://github.com/user-attachments/assets/cde88968-7856-49ec-bdb1-53a82bf9caa3" />
+
